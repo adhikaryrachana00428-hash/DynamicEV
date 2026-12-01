@@ -103,3 +103,9 @@ Add a scenario by dropping a JSON file in `scenarios/` (event types: `charger_of
 real-world highway estimates. Charger names, power, opening hours and reviews are invented placeholders,
 not real stations, and live charger status is simulated throughout. Reserve is 15% in low traffic, 20% in
 moderate, 25% in heavy or unknown traffic.
+
+## Audit and evaluation workstream
+
+`data/audit/` contains the NH 75 corridor audit worksheet and blank, separate night-rating sheets for two raters. The worksheet records candidate charging stops, sources, and details still needing confirmation; distances are estimates. Complete the worksheet and ratings separately before importing audit data.
+
+`docs/DynAmic Report Evaluation Results (draft).md` is the draft evaluation-results section. Bracketed values are pending the final evaluation run and audit; do not report them as measured results until confirmed.
